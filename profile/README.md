@@ -15,6 +15,8 @@
 | **문의** | [neobit@neobit.co.kr](mailto:neobit@neobit.co.kr) |
 | **앱 다운로드** | https://play.google.com/store/apps/details?id=kr.co.neobit.cubefactory |
 | **웹 서비스** | https://app.neobit.co.kr |
+| **회사 사이트** | https://neobit.co.kr |
+| **블로그** | https://blog.naver.com/neobit-cubefactory |
 
 ---
 
