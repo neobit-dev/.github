@@ -67,17 +67,17 @@
 
 | 프로젝트 | 하는 일 |
 |----------|---------|
-| [cube-factory-server](./cube-factory-server) | 큐브팩토리 **서버** — 장비 연동, 데이터 저장, 제어·알람·자동화 처리 |
-| [cube-factory-app](./cube-factory-app) | **현장 사용자용 Android 앱** — 제어, 모니터링, CCTV, 알림, 농장 운영 |
-| [cube-factory-app-management](./cube-factory-app-management) | **관리자용 Android 앱** — 고객·장비·설치 현황, A/S 지원 |
-| [cube-factory-user-web](./cube-factory-user-web) | **사용자 웹** — 사무실·PC에서 제어와 대시보드 |
-| [cube-factory-admin-web](./cube-factory-admin-web) | **관리자 웹** — 관리자 앱의 웹 버전 |
-| [assist-service](./assist-service) | **생육 어시스트 안전화 서비스** — 장소에 맞는 환경제어 배치 및 AI 폭주 방지용 안전화 판정 로직 |
-| [env-ai-service](./env-ai-service) | **생육 어시스트 AI** — 환경·제어·내외부 환경을 통한 제어컨트롤러 자동화 AI |
-| [assist-sandbox](./assist-sandbox) | **생육 어시스트 AI 샌드박스** — 현장 가상화 및 파인튜닝 모듈 |
+| [cube-factory-server](https://github.com/neobit-dev/cube-factory-server) | 큐브팩토리 **서버** — 장비 연동, 데이터 저장, 제어·알람·자동화 처리 |
+| [cube-factory-app](https://github.com/neobit-dev/cube-factory-app) | **현장 사용자용 Android 앱** — 제어, 모니터링, CCTV, 알림, 농장 운영 |
+| [cube-factory-app-management](https://github.com/neobit-dev/cube-factory-app-management) | **관리자용 Android 앱** — 고객·장비·설치 현황, A/S 지원 |
+| [cube-factory-user-web](https://github.com/neobit-dev/cube-factory-user-web) | **사용자 웹** — 사무실·PC에서 제어와 대시보드 |
+| [cube-factory-admin-web](https://github.com/neobit-dev/cube-factory-admin-web) | **관리자 웹** — 관리자 앱의 웹 버전 |
+| [assist-service](https://github.com/neobit-dev/assist-service) | **생육 어시스트 안전화 서비스** — 장소에 맞는 환경제어 배치 및 AI 폭주 방지용 안전화 판정 로직 |
+| [env-ai-service](https://github.com/neobit-dev/env-ai-service) | **생육 어시스트 AI** — 환경·제어·내외부 환경을 통한 제어컨트롤러 자동화 AI |
+| [assist-sandbox](https://github.com/neobit-dev/assist-sandbox) | **생육 어시스트 AI 샌드박스** — 현장 가상화 및 파인튜닝 모듈 |
 | ~~cube-factory-gateway-optimizer~~ | ~~**현장 서버** — NAT 우회, 장비 IP, 영상·통신 중계 P2P~~ 작업 전 |
-| [company-web](./company-web) | **회사·제품 소개 웹사이트** — 큐브팩토리 소개, 문의 |
-| [docs](./docs) | 내부 문서 |
+| [company-web](https://github.com/neobit-dev/company-web) | **회사·제품 소개 웹사이트** — 큐브팩토리 소개, 문의 |
+| [docs](https://github.com/neobit-dev/docs) | 내부 문서 |
 
 ---
 
