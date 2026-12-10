@@ -78,18 +78,19 @@
 
 | 프로젝트 | 하는 일 |
 |----------|---------|
-| [cube-factory-server](https://github.com/neobit-dev/cube-factory-server) | 큐브팩토리 **서버** — Modbus 장비 연동, 실시간 상태, 제어·알람·자동화, 생산관리 |
-| [cube-factory-app](https://github.com/neobit-dev/cube-factory-app) | **현장 사용자용 Android 앱** — 제어, 모니터링, CCTV, 알림, 농장 운영 |
-| [cube-factory-app-management](https://github.com/neobit-dev/cube-factory-app-management) | **관리자용 Android 앱** — 고객·장비·설치 현황, A/S 지원 |
-| [cube-factory-user-web](https://github.com/neobit-dev/cube-factory-user-web) | **사용자 웹** — 사용자 앱과 같은 기능. CCTV는 없음. 사무실에서 대시보드·제어·생산 |
-| [cube-factory-admin-web](https://github.com/neobit-dev/cube-factory-admin-web) | **관리자 웹** — 관리자 앱의 웹. CCTV 라이브·재생은 없음. 회원·장비·제어·운영 |
-| [assist-service](https://github.com/neobit-dev/assist-service) | **생육 어시스트 안전화 서비스** — 위험과 추천 동작만 계산. 장비 제어와 저장은 서버가 담당 |
-| [env-ai-service](https://github.com/neobit-dev/env-ai-service) | **생육 어시스트 AI** — 서버가 호출하는 환경 예측. 환경·제어·내외부 환경으로 자동화에 필요한 판단을 보조 |
-| [assist-sandbox](https://github.com/neobit-dev/assist-sandbox) | **생육 어시스트 AI 샌드박스** — 로컬 전용. 장소·장비·환경·작기를 가상으로 시험하며, 배포 앱에는 넣지 않음 |
-| [field-slave](https://github.com/neobit-dev/field-slave) | **가상 Modbus 슬레이브** — 실제 제어기 없이 서버 연동을 시험. GUI와 CLI |
-| ~~cube-factory-gateway-optimizer~~ | ~~**현장 서버** — NAT 우회, 장비 IP, 영상·통신 중계 P2P~~ 작업 전 |
-| [company-web](https://github.com/neobit-dev/company-web) | **회사·제품 소개 웹사이트** — 로그인 서비스와 별도인 공개 소개, 기능 안내, 문의 |
-| [docs](https://github.com/neobit-dev/docs) | 내부 문서 |
+| [cube-factory-server](https://github.com/neobit-dev/cube-factory-server) | 큐브팩토리 **서버** |
+| [cube-factory-app](https://github.com/neobit-dev/cube-factory-app) | 큐브팩토리 **사용자 앱** |
+| [cube-factory-app-management](https://github.com/neobit-dev/cube-factory-app-management) | 큐브팩토리 **관리자 앱** |
+| [cube-factory-user-web](https://github.com/neobit-dev/cube-factory-user-web) | 큐브팩토리 **사용자 웹** |
+| [cube-factory-admin-web](https://github.com/neobit-dev/cube-factory-admin-web) | 큐브팩토리 **관리자 웹** |
+| [assist-service](https://github.com/neobit-dev/assist-service) | **생육 어시스트 안전화 서비스** |
+| [env-ai-service](https://github.com/neobit-dev/env-ai-service) | **생육 어시스트 AI** |
+| [assist-sandbox](https://github.com/neobit-dev/assist-sandbox) | **생육 어시스트 AI 샌드박스** |
+| [field-slave](https://github.com/neobit-dev/field-slave) | **가상 Modbus 슬레이브** |
+| [release-console](https://github.com/neobit-dev/release-console) | **프로젝트 릴리즈 툴** |
+| [cube-factory-gateway-optimizer](https://github.com/neobit-dev/cube-factory-gateway-optimizer) | **현장 서버** · 개발 중 |
+| [company-web](https://github.com/neobit-dev/company-web) | **회사·제품 소개 웹** |
+| [docs](https://github.com/neobit-dev/docs) | **내부 문서** |
 
 ---
 
