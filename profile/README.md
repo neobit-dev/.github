@@ -40,17 +40,18 @@
 |---|---|
 | **앱·웹** | 사용자 앱과 사용자 웹에서 같은 계정, 같은 농장 정보를 확인 |
 | **한 계정** | 축사·하우스·창고를 구역으로 나눠 관리 |
+| **장비 연결** | 현장에 있는 제어기를 Modbus로 붙여, 기존 설비를 그대로 씀 |
 | **환경 제어** | 개폐기·환기·센서 상태를 보고 수동 제어. 루틴으로 시간·센서·날씨에 맞춤 |
-| **실황** | 홈과 실황 화면에서 센서·장비 상태를 확인 |
-| **CCTV** | 앱에서 카메라 보기와 제어. 웹 실황은 해당 기능을 켠 농장만 |
-| **알람** | 장비·센서 이상, 알림 규칙, 알림 이력 |
-| **한우** | 개체, 일정, 질병, 사료, 경영. 발정·번식·투약 일정 |
+| **실황** | 홈과 실황 화면에서 센서·장비 상태를 실시간으로 확인 |
+| **CCTV** | 사용자 앱에서 카메라 보기·제어. 사용자 웹과 관리자 웹에는 라이브·재생이 없음 |
+| **알람** | 장비·센서 이상, 알림 규칙, 알림 이력. 앱으로 푸시 |
+| **한우** | 개체, 일정, 질병, 사료, 경영. 발정·번식·투약 일정, 축산물 이력 |
 | **재배** | 작기·작업 일정, 농자재 입출고 |
 | **시세·방역** | 한우 경매 시세, 농산물 시세, 가축 질병 발생, 뉴스 |
 | **입차** | 차량 번호와 입차 이력 |
-| **작업일지** | 현장 작업 기록과 예정 |
+| **작업일지** | 현장 작업 기록과 예정. 직원 계정을 나눠 권한을 둠 |
 | **구역** | 동·하우스·창고를 조감도와 도면으로 확인 |
-| **생육어시스트** | 현장 환경에 맞춘 제어 보조. 관리 화면에서 농장 장비와 연결 |
+| **생육어시스트** | 환경 차이를 보고 위험과 동작을 추천. 장비에 쓰는 제어는 서버가 수행 |
 | **사후지원** | 관리자 앱·웹에서 고객 농장의 장비, 설치 점검, 장애 대응, A/S를 이어서 처리 |
 
 ---
@@ -77,16 +78,17 @@
 
 | 프로젝트 | 하는 일 |
 |----------|---------|
-| [cube-factory-server](https://github.com/neobit-dev/cube-factory-server) | 큐브팩토리 **서버** — 장비 연동, 데이터 저장, 제어·알람·자동화 처리 |
+| [cube-factory-server](https://github.com/neobit-dev/cube-factory-server) | 큐브팩토리 **서버** — Modbus 장비 연동, 실시간 상태, 제어·알람·자동화, 생산관리 |
 | [cube-factory-app](https://github.com/neobit-dev/cube-factory-app) | **현장 사용자용 Android 앱** — 제어, 모니터링, CCTV, 알림, 농장 운영 |
 | [cube-factory-app-management](https://github.com/neobit-dev/cube-factory-app-management) | **관리자용 Android 앱** — 고객·장비·설치 현황, A/S 지원 |
-| [cube-factory-user-web](https://github.com/neobit-dev/cube-factory-user-web) | **사용자 웹** — 사무실·PC에서 제어와 대시보드 |
-| [cube-factory-admin-web](https://github.com/neobit-dev/cube-factory-admin-web) | **관리자 웹** — 관리자 앱의 웹 버전 |
-| [assist-service](https://github.com/neobit-dev/assist-service) | **생육 어시스트 안전화 서비스** — 장소에 맞는 환경제어 배치 및 AI 폭주 방지용 안전화 판정 로직 |
-| [env-ai-service](https://github.com/neobit-dev/env-ai-service) | **생육 어시스트 AI** — 환경·제어·내외부 환경을 통한 제어컨트롤러 자동화 AI |
-| [assist-sandbox](https://github.com/neobit-dev/assist-sandbox) | **생육 어시스트 AI 샌드박스** — 현장 가상화 및 파인튜닝 모듈 |
+| [cube-factory-user-web](https://github.com/neobit-dev/cube-factory-user-web) | **사용자 웹** — 사용자 앱과 같은 기능. CCTV는 없음. 사무실에서 대시보드·제어·생산 |
+| [cube-factory-admin-web](https://github.com/neobit-dev/cube-factory-admin-web) | **관리자 웹** — 관리자 앱의 웹. CCTV 라이브·재생은 없음. 회원·장비·제어·운영 |
+| [assist-service](https://github.com/neobit-dev/assist-service) | **생육 어시스트 안전화 서비스** — 위험과 추천 동작만 계산. 장비 제어와 저장은 서버가 담당 |
+| [env-ai-service](https://github.com/neobit-dev/env-ai-service) | **생육 어시스트 AI** — 서버가 호출하는 환경 예측. 환경·제어·내외부 환경으로 자동화에 필요한 판단을 보조 |
+| [assist-sandbox](https://github.com/neobit-dev/assist-sandbox) | **생육 어시스트 AI 샌드박스** — 로컬 전용. 장소·장비·환경·작기를 가상으로 시험하며, 배포 앱에는 넣지 않음 |
+| [field-slave](https://github.com/neobit-dev/field-slave) | **가상 Modbus 슬레이브** — 실제 제어기 없이 서버 연동을 시험. GUI와 CLI |
 | ~~cube-factory-gateway-optimizer~~ | ~~**현장 서버** — NAT 우회, 장비 IP, 영상·통신 중계 P2P~~ 작업 전 |
-| [company-web](https://github.com/neobit-dev/company-web) | **회사·제품 소개 웹사이트** — 큐브팩토리 소개, 문의 |
+| [company-web](https://github.com/neobit-dev/company-web) | **회사·제품 소개 웹사이트** — 로그인 서비스와 별도인 공개 소개, 기능 안내, 문의 |
 | [docs](https://github.com/neobit-dev/docs) | 내부 문서 |
 
 ---
